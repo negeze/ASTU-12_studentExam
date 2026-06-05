@@ -36,11 +36,11 @@ const LoginPage: React.FC = () => {
         <form onSubmit={handleSubmit}>
 
           <div className="mb-4">
-            <label className="block mb-2">Email</label>
+            <label className="block mb-2">User Name</label>
             <input
-              type="email"
+              type="text"
               name="email"
-              placeholder="Enter Email"
+              placeholder="Enter User Name"
               className="w-full border p-3 rounded-lg"
               value={formData.email}
               onChange={handleChange}
